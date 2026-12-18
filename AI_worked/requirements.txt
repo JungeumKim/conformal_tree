@@ -1,0 +1,9 @@
+# Versions used in this workspace (Python 3.13.18) for AI_worked/results.
+# scikit-learn changes the random-forest black box (d > 1 data sets). The authors' setup.py extra
+# ".[benchmarks]" pins scikit-learn 1.7.2 instead; see AI_worked/README.md.
+# AI_worked/code/llm_training has its own requirements.txt (Python 3.12, scikit-learn 1.8.0).
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2

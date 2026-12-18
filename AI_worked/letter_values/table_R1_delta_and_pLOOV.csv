@@ -1,0 +1,25 @@
+Experiment,Alg.,delta range,delta max,p_LOOV range,p_LOOV max
+Data 1 (Section 4.1),std,0.814,0.806,0.0001,0.0001
+Data 1 (Section 4.1),hal,0.032,0.016,0.0001,0.0001
+Data 2 (Section 4.1),std,0.814,0.806,0.0014,0.0014
+Data 2 (Section 4.1),hal,0.032,0.016,0.0014,0.0014
+Data 1 (Section 4.2),std,0.132,0.126,0.0021,0.0021
+Data 1 (Section 4.2),hal,0.024,0.012,0.0021,0.0021
+Data 2 (Section 4.2),std,0.308,0.294,0.0067,0.0046
+Data 2 (Section 4.2),hal,0.056,0.028,0.0047,0.0047
+concrete,std,0.489,0.381,0.0246,0.0182
+concrete,hal,0.245,0.122,0.0132,0.0104
+bio,std,0.105,0.080,0.0015,0.0013
+bio,hal,0.055,0.028,0.0008,0.0007
+bike,std,0.648,0.440,0.0194,0.0157
+bike,hal,0.440,0.220,0.0100,0.0082
+homes,std,0.161,0.109,0.0043,0.0041
+homes,hal,0.109,0.054,0.0029,0.0025
+star,std,0.272,0.164,0.0072,0.0066
+star,hal,0.222,0.111,0.0066,0.0057
+community,std,1.000,1.000,0.0830,0.0769
+community,hal,1.000,1.000,0.0323,0.0261
+Legislator classification,std,0.845,0.837,0.0011,0.0000
+Legislator classification,hal,0.025,0.012,0.0011,0.0000
+Skin-disease classification,std,1.000,1.000,0.0906,0.0130
+Skin-disease classification,hal,1.000,1.000,0.0386,0.0062
