@@ -39,6 +39,26 @@ AI_worked/
     REPORT.md          results/ against the letter
 ```
 
+## First step after cloning: unzip two folders
+
+Two folders have too many files for the GitHub web upload, so they are stored as zip files.
+Unzip each one in place before running anything.
+
+```sh
+cd AI_worked
+unzip results.zip                                    # -> AI_worked/results/
+cd code/llm_training/authors
+unzip exp_data.zip                                   # -> AI_worked/code/llm_training/authors/exp_data/
+```
+
+- `results/` holds the saved results (about 4,000 small files). The notebook with `RERUN = False`,
+  every `--report-only` call and `check/compare.py` read it.
+- `exp_data/` holds the source files of the Gadre data set (211 files). Only a full rerun of
+  `run/reviewer_3_8_llm.py` reads it.
+
+After unzipping, the folders must sit at exactly these paths:
+`AI_worked/results/reviewer_1_1/...` and `AI_worked/code/llm_training/authors/exp_data/models/...`.
+
 ## Setup
 
 ```sh
